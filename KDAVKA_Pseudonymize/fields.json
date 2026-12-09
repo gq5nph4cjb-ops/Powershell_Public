@@ -1,0 +1,55 @@
+{
+  "note": "VZP DR 6.2.XXXIX, II-5.98 (ambulantní smíšená), ASCII form. Zero-based offsets. Verify the input uses these layouts before processing.",
+  "records": {
+    "D:88": {
+      "identifiers": [],
+      "timestamps": []
+    },
+    "A:93": {
+      "identifiers": [
+        {
+          "start": 34,
+          "length": 10
+        }
+      ],
+      "timestamps": []
+    },
+    "V:31": {
+      "identifiers": [],
+      "timestamps": [
+        {
+          "start": 1,
+          "length": 8,
+          "format": "ddMMyyyy"
+        }
+      ]
+    },
+    "N:3": {
+      "identifiers": [],
+      "timestamps": []
+    },
+    "G:7": {
+      "identifiers": [],
+      "timestamps": []
+    },
+    "Z:67": {
+      "identifiers": [
+        {
+          "start": 30,
+          "length": 10
+        }
+      ],
+      "timestamps": []
+    },
+    "L:45": {
+      "identifiers": [],
+      "timestamps": [
+        {
+          "start": 1,
+          "length": 8,
+          "format": "ddMMyyyy"
+        }
+      ]
+    }
+  }
+}
